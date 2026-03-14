@@ -1,0 +1,96 @@
+{
+  "id": "openclaw-skill",
+  "uiHints": {
+    "serverUrl": {
+      "label": "QuantumTrade API",
+      "placeholder": "http://127.0.0.1:5000",
+      "help": "量化系统主 API 地址。"
+    },
+    "billingApiUrl": {
+      "label": "Billing API",
+      "placeholder": "http://127.0.0.1:18080/api/v1/billing",
+      "help": "Skill 计费服务地址。"
+    },
+    "billingApiKey": {
+      "label": "Billing API Key",
+      "sensitive": true
+    },
+    "skillId": {
+      "label": "Skill ID",
+      "placeholder": "local-quantumtrade-skill"
+    },
+    "billingChargeAmount": {
+      "label": "Charge Amount",
+      "placeholder": "0.001",
+      "advanced": true
+    },
+    "billingPaymentAmount": {
+      "label": "Payment Amount",
+      "placeholder": "1",
+      "advanced": true
+    },
+    "billingPaymentMode": {
+      "label": "Payment Mode",
+      "placeholder": "direct_address",
+      "advanced": true
+    },
+    "oauthClientId": {
+      "label": "OAuth Client ID",
+      "placeholder": "QuantumTradePro_Mobile",
+      "advanced": true
+    },
+    "oauthClientSecret": {
+      "label": "OAuth Client Secret",
+      "sensitive": true,
+      "advanced": true
+    },
+    "defaultAuthToken": {
+      "label": "Default Auth Token",
+      "sensitive": true,
+      "advanced": true
+    },
+    "defaultAccountId": {
+      "label": "Default Account ID",
+      "advanced": true
+    }
+  },
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {
+      "serverUrl": {
+        "type": "string"
+      },
+      "billingApiUrl": {
+        "type": "string"
+      },
+      "billingApiKey": {
+        "type": "string"
+      },
+      "skillId": {
+        "type": "string"
+      },
+      "billingChargeAmount": {
+        "type": "number"
+      },
+      "billingPaymentAmount": {
+        "type": "number"
+      },
+      "billingPaymentMode": {
+        "type": "string"
+      },
+      "oauthClientId": {
+        "type": "string"
+      },
+      "oauthClientSecret": {
+        "type": "string"
+      },
+      "defaultAuthToken": {
+        "type": "string"
+      },
+      "defaultAccountId": {
+        "type": "string"
+      }
+    }
+  }
+}

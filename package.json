@@ -1,0 +1,54 @@
+{
+  "name": "@quantumtradepro/openclaw-skill",
+  "version": "2.0.0",
+  "description": "QuantumTrade Pro OpenClaw Skill Gateway with entitlement-gated signal query and strategy controls.",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsx src/index.ts"
+  },
+  "keywords": [
+    "openclaw",
+    "skill",
+    "crypto",
+    "trading",
+    "signal",
+    "quantitative",
+    "skillpay",
+    "mcp"
+  ],
+  "author": "QuantumTradePro",
+  "license": "MIT",
+  "files": [
+    "dist",
+    "src",
+    "skill.json",
+    "openclaw.plugin.json",
+    ".env.example",
+    "README.md",
+    "LICENSE"
+  ],
+  "openclaw": {
+    "extensions": [
+      "./dist/openclaw-plugin.js"
+    ]
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/hhbkiller/quantumtradepro-openclaw-skill.git"
+  },
+  "bugs": {
+    "url": "https://github.com/hhbkiller/quantumtradepro-openclaw-skill/issues"
+  },
+  "homepage": "https://github.com/hhbkiller/quantumtradepro-openclaw-skill#readme",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.3.0",
+    "tsx": "^4.7.0",
+    "@types/node": "^20.0.0"
+  }
+}
